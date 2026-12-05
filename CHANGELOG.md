@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Require `mio` 1.2.5 and `tokio` 1.54.1. Both stay within their current
+  major versions, so the client's public API is unchanged; every other
+  dependency is already at its latest release.
+
 ## 0.7.1 - 2026-11-24
 
 - Require `sozu-command-lib` 2.3.7 to align the client's protocol types with
