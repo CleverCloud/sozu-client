@@ -1,10 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.7.2 - 2026-12-05
 
+- Require `sozu-command-lib` 2.3.8 to align the client's protocol types with
+  Sōzu 2.3.8. The protocol gains the `ListenerHandoff` request and two
+  `ServerConfig` fields; the client's own public API is unchanged.
 - Require `mio` 1.2.5 and `tokio` 1.54.1. Both stay within their current
-  major versions, so the client's public API is unchanged; every other
-  dependency is already at its latest release.
+  major versions.
 
 ## 0.7.1 - 2026-11-24
 
